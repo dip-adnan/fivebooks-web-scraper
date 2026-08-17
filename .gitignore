@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.vscode/
+.idea/
+
+# Keep the generated dataset if your instructor requires submission.
+# Remove the next line if you want Git to track the CSV.
+# data/*.csv
+
+.DS_Store
+Thumbs.db
